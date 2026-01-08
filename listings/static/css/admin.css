@@ -1,0 +1,39 @@
+:root {
+    --primary-white: #fff;
+    --primary-orange: #ffc107;
+    --primary-red: #dc3545;
+    --primary-grey: #444;
+
+    /* Override Django's internal variables */
+    --primary: var(--primary-red);
+    --secondary: var(--primary-orange);
+    --header-bg: var(--primary-red);
+    --header-color: var(--primary-white);
+    --breadcrumbs-bg: var(--primary-orange);
+}
+
+#header {
+    background: var(--primary-red) !important;
+    box-shadow: 0px 2px 5px #444;
+}
+
+#branding h1, #branding h1 a {
+    font-weight: 700 !important;
+    font-family: 'Nunito', sans-serif;
+    color: var(--primary-white) !important;
+}
+
+div.breadcrumbs {
+    background: var(--primary-orange) !important;
+    color: var(--primary-grey) !important;
+    font-weight: bold;
+}
+
+.module h2, .module caption, .inline-group h2 {
+    background: var(--primary-orange) !important;
+}
+
+/* Button Overrides */
+.submit-row input.default, .submit-row input[type="submit"] {
+    background-color: var(--primary-red) !important;
+}
